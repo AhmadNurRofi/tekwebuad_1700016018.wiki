@@ -2,7 +2,7 @@
 Menurut saya yang paling penting dari Node.js adalah perangkat lunak ini dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Dan menurut sumbar yang saya baca Node.js juga memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx yang tentunya sangat mempermudah mengelola server web.
 
 ### Ekosistem Node.js pada sistem operasi Windows 10
-untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node js hanya cukup menggunakan cmd dengan istalasi tambahan [Git Bash](https://gitforwindows.org/)
+untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node js hanya cukup menggunakan cmd dengan instalasi tambahan [Git Bash](https://gitforwindows.org/)
 
 ### Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi Windows 10
 - membuka web [Node.js](https://nodejs.org/en/)

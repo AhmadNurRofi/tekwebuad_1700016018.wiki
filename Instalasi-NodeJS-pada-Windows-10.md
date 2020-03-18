@@ -12,5 +12,5 @@ untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node 
 - klik langkah langkah istall sesuai istalasi biasanya 
 
 ### Hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
-[screenshot](https://drive.google.com/file/d/1HB_7GflaDsR61HpyNU5BXNcEq7J3b4cB/view?usp=sharing )
+hasil pemasangan node.js pada Windows 10 [Screenshot](https://drive.google.com/file/d/1HB_7GflaDsR61HpyNU5BXNcEq7J3b4cB/view?usp=sharing )
 

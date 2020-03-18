@@ -1,7 +1,7 @@
-## Ulasan mengenai teknologi nodeJS
+### Ulasan mengenai teknologi nodeJS
 menurut saya yang paling penting dari Node.js adalah perangkat lunak ini dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Dan menurut sumbar yang saya baca Node.js juga memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
 
-# ekosistem sistem operasi pada perangkat Anda
+### ekosistem sistem operasi pada perangkat Anda
 untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node js hanya cukup menggunakan cmd dengan istalasi tambahan [https://gitforwindows.org/](Git Bash)
 
 

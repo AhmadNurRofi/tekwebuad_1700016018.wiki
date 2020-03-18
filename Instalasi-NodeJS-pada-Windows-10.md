@@ -9,3 +9,6 @@ untuk OS yang saya gunakan saat ini adalah Windows 10 dengan cara pemasangan nod
 
 - klik langkah langkah istall sesuai istalasi biasanya 
 
+
+https://drive.google.com/file/d/1HB_7GflaDsR61HpyNU5BXNcEq7J3b4cB/view?usp=sharing 
+

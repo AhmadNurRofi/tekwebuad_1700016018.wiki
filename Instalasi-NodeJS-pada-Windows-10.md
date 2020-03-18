@@ -1,10 +1,10 @@
 ### Ulasan mengenai teknologi nodeJS
-menurut saya yang paling penting dari Node.js adalah perangkat lunak ini dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Dan menurut sumbar yang saya baca Node.js juga memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx.
+menurut saya yang paling penting dari Node.js adalah perangkat lunak ini dapat berjalan di sistem operasi Windows, Mac OS X dan Linux tanpa perlu ada perubahan kode program. Dan menurut sumbar yang saya baca Node.js juga memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan program server web seperti Apache atau Nginx yang tentunya sangat mempermudah mengelola server web.
 
-### ekosistem sistem operasi pada perangkat Anda
+### Ekosistem sistem operasi pada perangkat Anda
 untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node js hanya cukup menggunakan cmd dengan istalasi tambahan [https://gitforwindows.org/](Git Bash)
 
-
+### Langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda
 - membuka web ( https://nodejs.org/en/ )
 - mendonload pada web :( https://nodejs.org/en/ ) dangan memilih tombol
 [button download](https://www.google.com/imgres?imgurl=https%3A%2F%2Fres.cloudinary.com%2Fpracticaldev%2Fimage%2Ffetch%2Fs--f7xR9ApP--%2Fc_limit%252Cf_auto%252Cfl_progressive%252Cq_auto%252Cw_880%2Fhttps%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fi%2Fw8serczfcoq9acndquk9.JPG&imgrefurl=https%3A%2F%2Fdev.to%2Febereplenty%2Fsetting-up-a-simple-secure-and-robust-node-js-server-10n0&tbnid=l_X0WxjfwQa7dM&vet=12ahUKEwiNrsmOg6PoAhUc8jgGHRGdCGUQMygPegUIARDtAQ..i&docid=Ox8rNG6Ty7S0DM&w=880&h=406&itg=1&q=button%20download%20node%20js&safe=strict&ved=2ahUKEwiNrsmOg6PoAhUc8jgGHRGdCGUQMygPegUIARDtAQ)

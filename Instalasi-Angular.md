@@ -5,7 +5,7 @@
 
 -membuat app baru dengan angular dengan mengetikan pada CMD / gitbash **ng new tekweb17000016018** [screenshoot](https://drive.google.com/file/d/1eKD95g49n4Gqcs3KIp6p3eE74UKiPkEO/view?usp=sharing)
 
-## Push Project Angular
+## Push Project Dengan Git
 
 -membuat file dengan nama **"halaman-utama.html"** dengan isi sesuai tugas [screenshoot](https://drive.google.com/file/d/1xLDH6lWaGBUrh2Ocmb8uHB2o3TG6vjqB/view?usp=sharing)
 

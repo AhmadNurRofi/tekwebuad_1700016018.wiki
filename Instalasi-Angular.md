@@ -14,4 +14,5 @@
 * **git add .** megelompokkan file yang ingin di push
 * **git commit -m tekweb1700016018** untuk membuat pesan pada file yang ingin dipush
 * **gut push -u origin master** untuk push ke branch pada repositori github
+
 [screenchoot](https://drive.google.com/file/d/1JFVH5mBB7oGddJsnSZOqDVCpuWTCEaG0/view?usp=sharing)

@@ -1,4 +1,5 @@
 * penambahan halaman baru dengan mengetikan pada console **ng generate component pages/home**
+
 ![5555](https://user-images.githubusercontent.com/62318730/77934646-90714200-72da-11ea-9f5a-f4e3bc42e6ef.png)
 
 * menambahkan code routing link pada halaman-utama.html 

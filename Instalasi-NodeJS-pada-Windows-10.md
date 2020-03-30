@@ -12,5 +12,7 @@ untuk OS yang saya gunakan saat ini adalah Windows 10 untuk mengoperasikan node 
 - klik langkah langkah istall sesuai istalasi biasanya 
 
 ### Hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang
-hasil pemasangan node.js pada Windows 10 [Screenshot](https://drive.google.com/file/d/1HB_7GflaDsR61HpyNU5BXNcEq7J3b4cB/view?usp=sharing )
+hasil pemasangan node.js pada Windows 10 
+![ss tekweb node js](https://user-images.githubusercontent.com/62318730/77905376-59863680-72b0-11ea-8bf5-d65bf0da6473.png)
+
 
